@@ -1,0 +1,2 @@
+# Web-Based-Thesis-Repository-with-AI-Powered-Plagiarism-Detection-for-Our-Lady-of-Lourdes-College
+The Web-Based Thesis Repository with AI-Powered Plagiarism Detection is an online platform created for Our Lady of Lourdes College to make thesis submission, storage, review, and management easier. It uses modern web tools and AI to ensure a secure, easy-to-use, and efficient system for both students and faculty.
